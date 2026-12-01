@@ -1,0 +1,19 @@
+{
+  "theme_path": "src/app/globals.css",
+  "hex_to_tailwind_map": {},
+  "static_rules": {
+    "must_not_have": [
+      "bg-[#",
+      "text-[#",
+      "border-[#",
+      "bg-red-",
+      "bg-blue-",
+      "bg-green-",
+      "text-red-",
+      "text-blue-",
+      "text-green-"
+    ],
+    "must_have": []
+  },
+  "plugin_rules": []
+}

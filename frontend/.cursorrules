@@ -1,0 +1,24 @@
+# Project Rules
+
+## Architecture
+- No `src/features/`. Co-locate `components/`, `hooks/`, `shema/` under `src/app/[route]/`.
+- Zero logic in `page.tsx` and `*-view.tsx`. All behavior in `hooks/use-*.ts`.
+- Default exports only in `app/`. Named arrow-function exports everywhere else.
+- Kebab-case files in `components/`, `hooks/`, `shema/`, `constant/`, `utils/`.
+- `index.ts` barrel in every folder.
+- Use `as const` objects — never TypeScript `enum`.
+
+## Imports
+- `@/` for anything outside the current route module.
+- `@/components/ui` barrel — never deep `@/components/ui/button`.
+- `@/hooks`, `@/constants`, `@/redux/slices` barrels.
+
+## Next.js
+- `"use client"` on hooks, views, forms, providers, interactive UI.
+- `page.tsx` stays thin — import view, default export.
+
+## Forms
+- Zod in `shema/`. RHF + zodResolver in hooks. Toasts in hook `onSubmit`.
+
+## Styling
+- Semantic Tailwind tokens only. `cn()` for conditional classes.
